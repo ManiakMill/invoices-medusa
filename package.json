@@ -67,7 +67,8 @@
     "@medusajs/icons": "^2.13.3",
     "@medusajs/medusa": "^2.13.3",
     "@medusajs/test-utils": "^2.13.3",
-    "@medusajs/ui": "4.0.25"
+    "@medusajs/ui": "4.0.25",
+    "zod": "^3.24.1 || ^4.0.0"
   },
   "engines": {
     "node": ">=20"
